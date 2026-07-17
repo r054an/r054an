@@ -1,5 +1,5 @@
 <h1 align="center">
-     <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=28&center=true&vCenter=true&width=550&height=30&color=ffffff&duration=1500&lines=Hello+folks!+👋;This+is+r054an+!;" />
+     <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=28&center=true&vCenter=true&width=550&height=50&color=ffffff&duration=1500&lines=Hello+folks!+👋;This+is+r054an+!;" />
         &nbsp;
 </h1>
 
@@ -9,16 +9,12 @@
 
 #### A passionate software engineer who loves building beautiful, functional, secure, and user-centric embedded and mobile applications.
 
-Ask me about: **Embedded software development, mobile/web applications development...or anything**
+#### Ask me about: Embedded software development, mobile/web applications development...or anything
 
 ### 🛠️ Languages and Tools
 <br>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,ts,flutter,dart,postgres,supabase,cmake" />
-    &nbsp;
-  <img src="https://skillicons.dev/icons?i=html,androidstudio,vscode,git,postman,figma,linux,windows" />
-    &nbsp;
-  <img src="https://skillicons.dev/icons?i=github,gitlab,jenkins,docker,bash" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,ts,flutter,dart,postgres,supabase,cmake,html,androidstudio,vscode,git,postman,figma,linux,windows,github,gitlab,jenkins,docker,bash" />
 </p>
 <hr>
 
