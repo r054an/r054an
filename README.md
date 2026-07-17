@@ -4,7 +4,7 @@
 </h1>
 
 <p align='center'>
-  <a href="www.linkedin.com/in/roshan-ramesh-rr96"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/roshan-ramesh-rr96"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 #### A passionate software engineer who loves building beautiful, functional, secure, and user-centric embedded and mobile applications.
